@@ -1,0 +1,2 @@
+Bu projemde ağırlık olarak bootstrap olmak üzere htmlve css ile sitemin ön yüzünü tasarladım.Bootstrap ın bir çok özelliğinin kullanıldığı projemde
+Oluşturduğum menular,harita bilgisi,image,navbar,icon gibi bir çok özellik bulunmaktadır. 
